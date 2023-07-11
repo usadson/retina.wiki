@@ -1,6 +1,13 @@
 # Progress status of the [ACID 1 Test][acid1]
 This page contains the progress of the [ACID 1][acid1] test.
 
+## 2023-07-11 (commit [834e896](https://github.com/usadson/retina/commit/834e8961c383957fe4766be4ab374181d8ec0c02))
+<img src="https://github.com/usadson/retina/assets/58562158/eca504af-3d38-4055-8335-23cdb88176cf"
+     alt="Visual image of the ACID 1 test, as shown in the Retina browser."
+     width="400"/>
+<br>
+The text color was being passed as RGRA, which makes the color of the text look nicer in this update. I'm currently reworking the layout systems, so unfortunately the whole viewport isn't filled with the background color. Also, pseudo selectors are now supported, making the 🔗 `:link`, or `<a>` appear as blue! 
+
 ## 2023-07-09 (commit [ad5b335](https://github.com/usadson/retina/commit/ad5b33537b472247648b66ee9ee7656dd2a6cf7c))
 <img src="https://github.com/usadson/retina/assets/58562158/88c8ee41-4708-4d00-a87a-65adae534cc4"
      alt="Visual image of the ACID 1 test, as shown in the Retina browser."
