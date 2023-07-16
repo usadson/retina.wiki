@@ -1,0 +1,94 @@
+## Table of Contents
+1. [Legend](#legend)
+2. [Properties](#properties)
+3. [At-rules](#at-rules)
+4. [Values](#values)
+5. [References](#references)
+
+
+## Legend
+Fully supported: ✔️ \
+Partial support: ⚠️ \
+Broken: ⛑️ \
+Not supported: ❌ \
+Won't be implemented in the near future: ⛔ 
+
+
+## Properties
+| Property                      | Parse | Compute/Lookup | Layout | Paint  | Explanation
+|-------------------------------|-------|----------------|--------|--------|---------------------------------------------------------------------------------------------------
+| background                    | ❌    | ❌             | ❌    | ❌     | Allows multiple layers of backgrounds, not supported
+| background-color              | ✔️    | ✔️             | ✔️    | ✔️     | 
+| background-image              | ⚠️    | ✔️             | ✔️    | ⚠️     | Gradients aren't supported
+| background-image              | ⚠️    | ✔️             | ✔️    | ⚠️     | Gradients aren't supported
+| border                        | ✔️    | ✔️             | ✔️    | ✔️     | 
+| border-color                  | ✔️    | ✔️             | ✔️    | ✔️     | 
+| border-width                  | ✔️    | ✔️             | ✔️    | ✔️     | 
+| border-style                  | ⚠️    | ✔️             | ✔️    | ⚠️     | Only `none` and `solid`
+| border-bottom                 | ✔️    | ✔️             | ✔️    | ✔️     | 
+| border-left                   | ✔️    | ✔️             | ✔️    | ✔️     | 
+| border-right                  | ✔️    | ✔️             | ✔️    | ✔️     | 
+| border-top                    | ✔️    | ✔️             | ✔️    | ✔️     | 
+| color                         | ✔️    | ✔️             | ✔️    | ✔️     | 
+| font                          | ⚠️    | ⚠️             | ✔️    | ⚠️     | Not all values are supported
+| font-family                   | ✔️    | ⚠️             | ✔️    | ✔️     | Doesn't lookup certain named fonts (such as emoji) and doesn't support external fonts
+| font-kerning                  | ✔️    | ✔️             | ✔️    | ✔️     | 
+| font-size                     | ✔️    | ✔️             | ✔️    | ✔️     | 
+| font-stretch                  | ✔️    | ❌             | ✔️    | ❌     | Not honored
+| font-style                    | ✔️    | ❌             | ✔️    | ❌     | Not honored
+| font-variant-ligatures        | ✔️    | ✔️             | ✔️    | ✔️     |
+| font-weight                   | ✔️    | ⚠️             | ✔️    | ⚠️     | Not honored
+| height                        | ⚠️    | ✔️             | ⚠️    | ✔️     | Formatting Contexts don't properly use this value, and `fit-content` etc. aren't supported 
+| margin                        | ✔️    | ✔️             | ⚠️    | ✔️     | Shouldn't apply (fully) to `display: inline` boxes
+| margin-bottom                 | ✔️    | ✔️             | ⚠️    | ✔️     | Shouldn't apply (fully) to `display: inline` boxes
+| margin-block                  | ✔️    | ✔️             | ⚠️    | ✔️     | Doesn't use the `writing-mode`, `direction`, etc.
+| margin-inline                 | ✔️    | ✔️             | ⚠️    | ✔️     | Doesn't use the `writing-mode`, `direction`, etc.
+| margin-left                   | ✔️    | ✔️             | ✔️    | ✔️     |
+| margin-right                  | ✔️    | ✔️             | ✔️    | ✔️     |
+| margin-top                    | ✔️    | ✔️             | ✔️    | ✔️     |
+| padding                       | ✔️    | ✔️             | ✔️    | ✔️     |
+| padding-bottom                | ✔️    | ✔️             | ✔️    | ✔️     |
+| padding-left                  | ✔️    | ✔️             | ✔️    | ✔️     |
+| padding-right                 | ✔️    | ✔️             | ✔️    | ✔️     |
+| padding-top                   | ✔️    | ✔️             | ✔️    | ✔️     |
+| width                         | ⚠️    | ✔️             | ✔️    | ✔️     | Formatting Contexts don't properly use this value, and `fit-content` etc. aren't supported 
+| white-space                   | ✔️    | ✔️             | ⚠️    | ✔️     | `pre` isn't used properly
+
+
+## At-rules
+| Name                  | Parsing | Computation | Explanation
+|-----------------------|---------|-------------|-----------
+| @animation            | ❌      | ❌          |
+| @charset              | ❌      | ❌          |
+| @import               | ❌      | ❌          |
+| @font-face            | ❌      | ❌          |
+| @media                | ⚠️      | ✔️          | Only `all`, `screen` and `print` media-types are supported
+| @namespace            | ⛔      | ⛔          | This aplies primarily to XML, which will probably not be implemented at all, there are certainly other features that have more priority
+
+
+## Values
+| Value                         | Parsing | Compute | Explanation
+|-------------------------------|---------|---------|-------------
+| `<angle>`                     | ❌      | ❌      | Not supported
+| `<color>`                     | ⚠️      | ⚠️      | System colors, e.g. `ActiveColor` aren't supported
+| `<frequency>`                 | ❌      | ❌      | Not supported
+| Global values                 | ❌      | ❌      | Not supported
+| `<image>`                     | ⚠️      | ⚠️      | Gradients aren't supported
+| `<length>`                    | ⚠️      | ⚠️      | Newer sizes aren't supported such as `ch` and `dvs`
+| Mathematical Expressions      | ❌      | ❌      | Not supported
+| `<percentage>`                | ✔️      | ✔️      |
+| `<position>`                  | ❌      | ❌      | Not supported
+| `<ratio>`                     | ❌      | ❌      | Not supported
+| `<resolution>`                | ❌      | ❌      | Not supported
+| `<string>`                    | ✔️      | ✔️      |
+| `<url>`                       | ✔️      | ✔️      | `<bad-url>` is currently ignored, should anything be done with it?
+| `var(...)`                    | ❌      | ❌      | Not supported
+
+
+## References
+* [CSS Color Module Level 5][CSS-COLOR-5]
+* [CSS Values and Units Module Level 4][CSS-VALUES-4]
+
+
+[CSS-COLOR-5]: https://drafts.csswg.org/css-color-5/
+[CSS-VALUES-4]: https://drafts.csswg.org/css-values/
