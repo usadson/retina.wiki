@@ -38,7 +38,7 @@ Won't be implemented in the near future: ⛔
 | font-style                    | ✔️    | ❌             | ✔️    | ❌     | Not honored
 | font-variant-caps             | ✔️    | ⚠️             | ✔️    | ✔️     | Supported at font-level, but some [should be emulated for backwards-compatibiliy with CSS 2.1](https://drafts.csswg.org/css-fonts/#valdef-font-variant-caps-titling-caps) if the feature isn't supported by the given font
 | font-variant-ligatures        | ✔️    | ✔️             | ✔️    | ✔️     |
-| font-weight                   | ✔️    | ⚠️             | ✔️    | ⚠️     | Not honored
+| font-weight                   | ✔️    | ⚠️             | ✔️    | ✔️     |
 | height                        | ⚠️    | ✔️             | ⚠️    | ✔️     | Formatting Contexts don't properly use this value, and `fit-content` etc. aren't supported 
 | margin                        | ✔️    | ✔️             | ⚠️    | ✔️     | Shouldn't apply (fully) to `display: inline` boxes
 | margin-bottom                 | ✔️    | ✔️             | ⚠️    | ✔️     | Shouldn't apply (fully) to `display: inline` boxes
