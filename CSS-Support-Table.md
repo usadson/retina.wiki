@@ -52,6 +52,11 @@ Won't be implemented in the near future: ⛔
 | padding-left                  | ✔️    | ✔️             | ✔️    | ✔️     |
 | padding-right                 | ✔️    | ✔️             | ✔️    | ✔️     |
 | padding-top                   | ✔️    | ✔️             | ✔️    | ✔️     |
+| text-decoration               | ✔️    | ✔️             | ✔️    | ⚠️     | See individual properties below
+| text-decoration-color         | ✔️    | ✔️             | ✔️    | ✔️     |
+| text-decoration-line          | ✔️    | ✔️             | ✔️    | ⚠️     | Only `none` and `underline` are supported
+| text-decoration-style         | ✔️    | ✔️             | ✔️    | ❌     | Not honored
+| text-decoration-skip-ink      | ❌    | ❌             | ❌    | ❌     |
 | width                         | ⚠️    | ✔️             | ✔️    | ✔️     | Formatting Contexts don't properly use this value, and `fit-content` etc. aren't supported 
 | white-space                   | ✔️    | ✔️             | ⚠️    | ✔️     | `pre` isn't used properly
 
