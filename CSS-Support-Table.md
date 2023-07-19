@@ -59,6 +59,7 @@ Newer values aren't supported yet: 🧨
 | text-decoration-line          | ✔️    | ✔️             | ✔️    | 🧨 ♿ | `blink`, `spelling-error`, `grammar-error` not supported
 | text-decoration-style         | ✔️    | ✔️             | ✔️    | ❌     | Not honored
 | text-decoration-skip-ink      | ❌    | ❌             | ❌    | ❌     |
+| text-transform                | ✔️    | ✔️             | ⚠️    | ✔️     | `full-width` and `full-size-kana` aren't supported, only Dutch IJ diagraph supported as capitalization edge-case, which might be incorrect.
 | width                         | ⚠️    | ✔️             | ✔️    | ✔️     | Formatting Contexts don't properly use this value, and `fit-content` etc. aren't supported 
 | white-space                   | ✔️    | ✔️             | ⚠️    | ✔️     | `pre` isn't used properly
 
