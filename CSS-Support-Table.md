@@ -11,7 +11,9 @@ Fully supported: ✔️ \
 Partial support: ⚠️ \
 Broken: ⛑️ \
 Not supported: ❌ \
-Won't be implemented in the near future: ⛔ 
+Won't be implemented in the near future: ⛔ \
+Partial support because of accessibility: ♿ \
+Newer values aren't supported yet: 🧨
 
 
 ## Properties
@@ -54,7 +56,7 @@ Won't be implemented in the near future: ⛔
 | padding-top                   | ✔️    | ✔️             | ✔️    | ✔️     |
 | text-decoration               | ✔️    | ✔️             | ✔️    | ⚠️     | See individual properties below
 | text-decoration-color         | ✔️    | ✔️             | ✔️    | ✔️     |
-| text-decoration-line          | ✔️    | ✔️             | ✔️    | ⚠️     | Only `none` and `underline` are supported
+| text-decoration-line          | ✔️    | ✔️             | ✔️    | 🧨 ♿ | `blink`, `spelling-error`, `grammar-error` not supported
 | text-decoration-style         | ✔️    | ✔️             | ✔️    | ❌     | Not honored
 | text-decoration-skip-ink      | ❌    | ❌             | ❌    | ❌     |
 | width                         | ⚠️    | ✔️             | ✔️    | ✔️     | Formatting Contexts don't properly use this value, and `fit-content` etc. aren't supported 
