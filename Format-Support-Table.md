@@ -11,28 +11,35 @@ Partial support: ⚠️ \
 Broken: ⛑️ \
 Not supported: ❌ \
 Won't be implemented in the near future: ⛔ \
+Legal connotations: ⚖️ \
 
 
 ## Image Formats - Bitmap
-| Name      | Supported | Provider      | Notes 
-|-----------|-----------|---------------|-------
-| AVIF      | ✔️        | [image-rs]    |
-| APNG      | ❌        | [image-rs]    | Not animated, and treated like regular PNG
-| BMP       | ✔️        | [image-rs]    |
-| DDS       | ✔️        | [image-rs]    |
-| FARBFELD  | ✔️        | [image-rs]    |
-| GIF       | ✔️        | [image-rs]    |
-| HDR       | ✔️        | [image-rs]    |
-| ICO       | ✔️        | [image-rs]    | Favicons aren't supported
-| JPEG      | ✔️        | [image-rs]    |
-| JPEG XL   | ❌        | [image-rs]    | Not supported yet
-| OpenEXR   | ✔️        | [image-rs]    |
-| PNG       | ✔️        | [image-rs]    | See APNG
-| PNM       | ✔️        | [image-rs]    |
-| QOI       | ✔️        | [image-rs]    |
-| TGA       | ✔️        | [image-rs]    |
-| TIFF      | ✔️        | [image-rs]    |
-| WebP      | ⚠️        | [image-rs]    | Can be animated, but only the first frame will be displayed
+| Name      | Still Support | Animation Support   | Provider      | Notes 
+|-----------|---------------|---------------------|---------------|-------
+| AVIF      | ✔️            | ❌                  | [image-rs]    |
+| APNG      | ✔️            | ❌                  | [image-rs]    | Not animated, and treated like regular PNG
+| BMP       | ✔️            |                     | [image-rs]    |
+| DDS       | ✔️            |                     | [image-rs]    |
+| Exif      | ⛔            |                     |               | Doesn't seem needed, might be fun
+| FARBFELD  | ✔️            |                     | [image-rs]    |
+| GIF       | ✔️            | ✔️                  | [image-rs]    |
+| HDR       | ✔️            |                     | [image-rs]    |
+| ICO       | ✔️            |                     | [image-rs]    | Favicons aren't supported
+| HEIC      | ⛔ ⚖️         |                     |               | Can't be implemented due to non-free licensing by MPEG LA. AVIF and JPEG XL are alternatives for this format.
+| JPEG      | ✔️            |                     | [image-rs]    |
+| JPEG 2000 | ❌            |                     |               | Not supported
+| JPEG XL   | ❌            |                     |               | Not supported yet
+| JPEG XR   | ❌            |                     |               | Not supported
+| JPEG XT   | ❌            |                     |               | Not supported
+| JPEG XS   | ❌            |                     |               | Not supported
+| OpenEXR   | ✔️            |                     | [image-rs]    |
+| PNG       | ✔️            |                     | [image-rs]    | See APNG
+| PNM       | ✔️            |                     | [image-rs]    |
+| QOI       | ✔️            |                     | [image-rs]    |
+| TGA       | ✔️            |                     | [image-rs]    |
+| TIFF      | ✔️            |                     | [image-rs]    |
+| WebP      | ✔️            | ❌                  | [image-rs]    | Can be animated, but only the first frame will be displayed
 
 
 
