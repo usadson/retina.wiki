@@ -35,7 +35,7 @@ Newer values aren't supported yet: 🧨
 | font                          | ⚠️    | ⚠️             | ✔️    | ⚠️     | Not all values are supported
 | font-family                   | ✔️    | ⚠️             | ✔️    | ✔️     | Doesn't lookup certain named fonts (such as emoji) and doesn't support external fonts
 | font-kerning                  | ✔️    | ✔️             | ✔️    | ✔️     | 
-| font-size                     | ✔️    | ✔️             | ✔️    | ✔️     | 
+| font-size                     | ⚠️️    | ⚠️             | ✔️    | ✔️     | Percentage font sizes are not yet supported
 | font-stretch                  | ✔️    | ❌             | ✔️    | ❌     | Not honored
 | font-style                    | ✔️    | ❌             | ✔️    | ❌     | Not honored
 | font-variant-caps             | ✔️    | ⚠️             | ✔️    | ✔️     | Supported at font-level, but some [should be emulated for backwards-compatibiliy with CSS 2.1](https://drafts.csswg.org/css-fonts/#valdef-font-variant-caps-titling-caps) if the feature isn't supported by the given font
