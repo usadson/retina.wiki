@@ -37,7 +37,7 @@ Newer values aren't supported yet: 🧨
 | font-kerning                  | ✔️    | ✔️             | ✔️    | ✔️     | 
 | font-size                     | ⚠️️    | ⚠️             | ✔️    | ✔️     | Percentage font sizes are not yet supported
 | font-stretch                  | ✔️    | ❌             | ✔️    | ❌     | Not honored
-| font-style                    | ✔️    | ❌             | ✔️    | ❌     | Not honored
+| font-style                    | ✔️    | ✔️             | ✔️    | ✔️     | Note: fonts can be synthesized, but aren't at the moment.
 | font-variant-caps             | ✔️    | ⚠️             | ✔️    | ✔️     | Supported at font-level, but some [should be emulated for backwards-compatibiliy with CSS 2.1](https://drafts.csswg.org/css-fonts/#valdef-font-variant-caps-titling-caps) if the feature isn't supported by the given font
 | font-variant-east-asian       | ✔️    | ✔️             | ✔️    | ✔️     |
 | font-variant-ligatures        | ✔️    | ✔️             | ✔️    | ✔️     |
