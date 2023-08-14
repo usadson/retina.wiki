@@ -70,9 +70,9 @@ Newer values aren't supported yet: 🧨
 | Name                  | Parsing | Computation | Explanation
 |-----------------------|---------|-------------|-----------
 | @animation            | ❌      | ❌          |
-| @charset              | ❌      | ❌          |
+| @charset              | ✔️      | ✔️          |
 | @import               | ❌      | ❌          |
-| @font-face            | ❌      | ❌          |
+| @font-face            | ✔️      | ⚠️          | Mostly supported, just `unicode-ranges` is not correctly used
 | @media                | ⚠️      | ✔️          | Only `all`, `screen` and `print` media-types are supported
 | @namespace            | ⛔      | ⛔          | This aplies primarily to XML, which will probably not be implemented at all, there are certainly other features that have more priority
 
