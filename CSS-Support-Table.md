@@ -32,6 +32,7 @@ Newer values aren't supported yet: 🧨
 | border-right                  | ✔️    | ✔️             | ✔️    | ✔️     | 
 | border-top                    | ✔️    | ✔️             | ✔️    | ✔️     | 
 | color                         | ✔️    | ✔️             | ✔️    | ✔️     | 
+| cursor                        | ⚠️    | ✔️             | ✔️    | ✔️     | URL cursor images are not supported
 | font                          | ⚠️    | ⚠️             | ✔️    | ⚠️     | Not all values are supported
 | font-family                   | ✔️    | ⚠️             | ✔️    | ✔️     | Doesn't lookup certain named fonts (such as emoji) and doesn't support external fonts
 | font-kerning                  | ✔️    | ✔️             | ✔️    | ✔️     | 
