@@ -1,6 +1,14 @@
 # Progress status of the [ACID 1 Test][acid1]
 This page contains the progress of the [ACID 1][acid1] test.
 
+## 2023-08-17 (commit [bd7901b](https://github.com/usadson/retina/commit/bd7901b6720316c985f2f1e8ca5257fce5deb420))
+<img src="https://github.com/usadson/retina/assets/58562158/b650c868-57d2-484d-8c5f-f696900a2956"
+     alt="Visual image of the ACID 1 test, as shown in the Retina browser."
+     width="400"/>
+<br>
+Some regressions in text fragmentation/anonymous layout, but the text quality is much nicer.
+
+
 ## 2023-07-11 (commit [834e896](https://github.com/usadson/retina/commit/834e8961c383957fe4766be4ab374181d8ec0c02))
 <img src="https://github.com/usadson/retina/assets/58562158/eca504af-3d38-4055-8335-23cdb88176cf"
      alt="Visual image of the ACID 1 test, as shown in the Retina browser."
