@@ -1,7 +1,8 @@
 ## Table of Contents
 1. [Legend](#legend)
-2. [Image Formats - Bitmap](#image-formats---bitmap)
-3. [Image Formats - Vector](#image-formats---vector)
+2. [Font Formats](#font-formats)
+3. [Image Formats - Bitmap](#image-formats---bitmap)
+4. [Image Formats - Vector](#image-formats---vector)
 5. [References](#references)
 
 
@@ -12,6 +13,18 @@ Broken: ⛑️ \
 Not supported: ❌ \
 Won't be implemented in the near future: ⛔ \
 Legal connotations: ⚖️ \
+
+## Font Formats
+| Name          | Supported | Notes 
+|---------------|-----------|-------
+| Collection    | ❌        |
+| CFF           | ⛔        |
+| OpenType      | ✔️        |
+| SFNT          | ⛔        |
+| SVG           | ❌        | 
+| TrueType      | ✔️        |
+| WOFF          | ✔️        | 
+| WOFF2         | ✔️        | 
 
 
 ## Image Formats - Bitmap
