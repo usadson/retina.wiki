@@ -1,70 +1,32 @@
-## Table of Contents
-1. [Legend](#legend)
-2. [Font Formats](#font-formats)
-3. [Image Formats - Bitmap](#image-formats---bitmap)
-4. [Image Formats - Vector](#image-formats---vector)
-5. [References](#references)
+This wiki contains project-broad documentation for Retina, and articles related to web browsers in general. The goal is to cover some concepts that might be hard to understand for those not within the web browsing space.
 
-
-## Legend
-Fully supported: ✔️ \
-Partial support: ⚠️ \
-Broken: ⛑️ \
-Not supported: ❌ \
-Won't be implemented in the near future: ⛔ \
-Legal connotations: ⚖️ \
-
-## Font Formats
-| Name          | Supported | Notes 
-|---------------|-----------|-------
-| Collection    | ❌        |
-| CFF           | ⛔        |
-| OpenType      | ✔️        |
-| SFNT          | ⛔        |
-| SVG           | ❌        | 
-| TrueType      | ✔️        |
-| WOFF          | ✔️        | 
-| WOFF2         | ✔️        | 
-
-
-## Image Formats - Bitmap
-| Name      | Still Support | Animation Support   | Provider      | Notes 
-|-----------|---------------|---------------------|---------------|-------
-| AVIF      | ✔️            | ❌                  | [image-rs]    |
-| APNG      | ✔️            | ❌                  | [image-rs]    | Not animated, and treated like regular PNG
-| BMP       | ✔️            |                     | [image-rs]    |
-| DDS       | ✔️            |                     | [image-rs]    |
-| Exif      | ⛔            |                     |               | Doesn't seem needed, might be fun
-| FARBFELD  | ✔️            |                     | [image-rs]    |
-| GIF       | ✔️            | ✔️                  | [image-rs]    |
-| HDR       | ✔️            |                     | [image-rs]    |
-| ICO       | ✔️            |                     | [image-rs]    | Favicons aren't supported
-| HEIC      | ⛔ ⚖️         |                     |               | Can't be implemented due to non-free licensing by MPEG LA. AVIF and JPEG XL are alternatives for this format.
-| JPEG      | ✔️            |                     | [image-rs]    |
-| JPEG 2000 | ❌            |                     |               | Not supported
-| JPEG XL   | ❌            |                     |               | Not supported yet
-| JPEG XR   | ❌            |                     |               | Not supported
-| JPEG XT   | ❌            |                     |               | Not supported
-| JPEG XS   | ❌            |                     |               | Not supported
-| OpenEXR   | ✔️            |                     | [image-rs]    |
-| PNG       | ✔️            |                     | [image-rs]    | See APNG
-| PNM       | ✔️            |                     | [image-rs]    |
-| QOI       | ✔️            |                     | [image-rs]    |
-| TGA       | ✔️            |                     | [image-rs]    |
-| TIFF      | ✔️            |                     | [image-rs]    |
-| WebP      | ✔️            | ❌                  | [image-rs]    | Can be animated, but only the first frame will be displayed
-
-
-
-## Image Formats - Vector
-| Name      | Supported | Provider      | Notes 
-|-----------|-----------|---------------|-------
-| SVG       | ❌        |               | Not supported yet
-| TinyVG    | ❌        |               | Not supported yet
-
-
-## References
-* [image-rs]
-
-
-[image-rs]: https://github.com/image-rs/image
+# Table of Contents
+1. [CSS Support Table](../CSS-Support-Table) \
+   1.1. [Legend](../CSS-Support-Table#legend) \
+   1.2. [Properties](../CSS-Support-Table#properties) \
+   1.3. [At-rules](../CSS-Support-Table#at-rules) \
+   1.4. [Values](../CSS-Support-Table#values) \
+   1.5. [References](../CSS-Support-Table#references)
+2. [Font Support Table](../Format-Support-Table) \
+   2.1. [Legend](../Format-Support-Table#legend) \
+   2.2. [Font Formats](../Format-Support-Table#font-formats) \
+   2.3. [Image Formats - Bitmap](../Format-Support-Table#image-formats---bitmap) \
+   2.4. [Image Formats - Vector](../Format-Support-Table#image-formats---vector) \
+   2.5. [References](../Format-Support-Table#references)
+3. [Progress — ACID 1](https://github.com/usadson/retina/wiki/Progress-%E2%80%94-ACID-1)
+4. [Text Rendering](../Text-Rendering) \
+  4.1. [Character Set](../Text-Rendering#character-set) \
+  4.2. [Character Encoding](../Text-Rendering#character-encoding) \
+  4.3 [Graphemes](../Text-Rendering#graphemes) \
+  4.4. [Font Faces](../Text-Rendering#font-faces) \
+  4.5. [Text Shaping](../Text-Rendering#text-shaping) \
+    4.5.1. [Kerning](../Text-Rendering#kerning) \
+    4.5.2. [Ligatures and other Font Features](../Text-Rendering#ligatures-and-other-font-features) \
+  4.6. [Text Layout](../Text-Rendering#text-layout) \
+  4.7. [Glyph Rasterization](../Text-Rendering#glyph-rasterization) \
+    4.7.1 [Hinting](../Text-Rendering#hinting) \
+      4.7.1.1 [Subpixel/ClearType](../Text-Rendering#subpixelcleartype) \
+  4.8. [Glyph Rendering](../Text-Rendering#glyph-rendering) \
+    4.8.1. [Gamma Correction](../Text-Rendering#gamma-correction) \
+    4.8.2. [Alpha Blending](../Text-Rendering#alpha-blending) \
+    4.8.3 [Masking](../Text-Rendering#masking)
